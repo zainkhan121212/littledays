@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS deliveries (
+ id TEXT PRIMARY KEY,
+ sender TEXT NOT NULL REFERENCES users(name) ON DELETE CASCADE,
+ recipient TEXT NOT NULL REFERENCES users(name) ON DELETE CASCADE,
+ opens INTEGER NOT NULL, body TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS declines (
+ sender TEXT NOT NULL REFERENCES users(name) ON DELETE CASCADE,
+ recipient TEXT NOT NULL REFERENCES users(name) ON DELETE CASCADE,
+ PRIMARY KEY(sender,recipient)
+);
+CREATE TABLE IF NOT EXISTS trials (
+ id TEXT PRIMARY KEY, buyer TEXT NOT NULL REFERENCES users(name) ON DELETE CASCADE,
+ recipient TEXT REFERENCES users(name) ON DELETE CASCADE,
+ kind TEXT NOT NULL CHECK(kind IN ('gift','print')),
+ due INTEGER NOT NULL, detail TEXT NOT NULL, cents INTEGER NOT NULL,
+ status TEXT NOT NULL, expires INTEGER, reference TEXT NOT NULL,
+ UNIQUE(buyer, reference)
+);
+PRAGMA user_version = 2;

@@ -1,0 +1,18 @@
+# Artwork and bundled content
+
+The native illustration layers are in src/ui.tsx and src/journal.ts. The logo, app icon, flower variants, positions and interaction design were made for this project. Fraunces, Nunito Sans and Kalam use the SIL Open Font License. License texts are in docs/licenses. Map outlines are from Natural Earth via world-atlas. Icons come from Lucide React Native. The fictional recording in assets/chai.wav was synthesized from new sample copy with Windows System.Speech. No personal diary material was used. The separate local screen walkthrough uses the Windows Microsoft Zira Desktop synthesized voice and captures from the QA scripts.
+
+The two prompts below went through the built-in imagegen tool. The panorama was stored as assets/meadow.jpg. The nine-photo contact sheet was split at the cell boundaries into assets/0.jpg through assets/8.jpg for the calendar and reader. The pictures illustrate a fictional journal.
+
+## Landscape prompt
+
+Wide panoramic illustration, aspect ratio 2.25:1, full bleed horizontal. Background art for an interactive little wildflower meadow. Gorgeous painterly gouache on warm textured paper, nostalgic Japanese picture book, exquisite confident cut-paper shapes, dry brush flecks, atmospheric depth. Upper left 48 percent BLANK pale duck egg blue sky for later type, entirely text free. Upper right golden apricot sun, two minimal swallows, a long streaky white cloud. On the right third a single tiny cream cottage with vermilion roof and blue door among three tall dark evergreen cypress trees, winding pale trail. Layered rolling hills center in misty teal, sage, light pear. Lower 42% lush emerald and olive grassy meadow with painterly little dark green leaves and textured blades, no flowers whatsoever, reserved for interactive blooms. Friendly, refined, calm, uplifting. No borders, no lettering, no people, no frames, no icons, no UI.
+
+## Album prompt
+
+A perfectly square contact sheet of NINE equally sized square photographic images, strictly a 3x3 grid with no white lines, no gutters, no border, no text. Beautiful, distinct real-life analog film photographs from the same personal photo album in Pakistan, Portra 400, rich deep blues honey tones, soft sunlight and fine film grain. Top left: sublime distant snowy Karakoram peaks above pine trees reflected in a luminous turquoise lake. Top center: two white cups of milky chai on a warm sunlit brown wooden cafe table top down. Top right: white sailboat on turquoise blue sea. Middle left: bright orange mandarins on a leafy tree in orchard. Middle center: rainy blue night atmospheric Lahore street glowing warm fairy lights. Middle right: a little glass vase with pink cosmos flowers in window light. Bottom left: beautiful old brick arched entrance with painted turquoise doors. Bottom center: candid ginger kitten napping on a cream blanket, viewed close up. Bottom right: stunning pink-orange sunset on the sea, small birds. No humans. No margins, NO text, 3 rows of 3.
+## Scenes and sounds in 2.1.1
+
+The six WebP stills, looping day meadow MP4 and sound effects under assets/scenes came from the supplied LittleDays 2.1.0 source archive. The day, rain and sunset scenes use paintings. Night adds a moonlit treatment. Earlier drawing scripts are historical references and can overwrite these files. The 2.1.1 planters, dated badges and ceramic pot are original React Native SVG and layout code in src/design.
+
+No independent licence or generation records for the 2.1.0 replacement paintings, video or sounds were supplied with this review. Confirm distribution rights with the original project owner before public release. The walkthrough uses fictional app data.

@@ -1,0 +1,166 @@
+{
+  "expo": {
+    "name": "LittleDays",
+    "slug": "littledays",
+    "scheme": "littledays",
+    "version": "2.4.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "app.littledays.journal",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Unlock your private journal.",
+        "LSApplicationQueriesSchemes": [
+          "spotify"
+        ]
+      }
+    },
+    "android": {
+      "package": "app.littledays.journal",
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_BACKGROUND_LOCATION"
+      ],
+      "permissions": [
+        "RECORD_AUDIO",
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION"
+      ],
+      "versionCode": 9,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/brand/adaptive-foreground.png",
+        "backgroundImage": "./assets/brand/adaptive-background.png",
+        "backgroundColor": "#1C4630",
+        "monochromeImage": "./assets/brand/adaptive-monochrome.png"
+      }
+    },
+    "plugins": [
+      "expo-font",
+      "expo-sqlite",
+      "expo-secure-store",
+      "expo-local-authentication",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notify/bell.png",
+          "color": "#1D6B52",
+          "sounds": ["./assets/notify/ld_chime.wav"]
+        }
+      ],
+      "expo-video",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Record a voice note you choose to keep."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose pictures for a memory or book.",
+          "cameraPermission": "Take a picture or video for a memory.",
+          "microphonePermission": "Record sound with a video."
+        }
+      ],
+      [
+        "expo-sharing",
+        {
+          "android": {
+            "enabled": true,
+            "singleShareMimeTypes": [
+              "image/*"
+            ],
+            "multipleShareMimeTypes": [
+              "image/*"
+            ]
+          },
+          "ios": {
+            "enabled": true,
+            "activationRule": {
+              "supportsImageWithMaxCount": 12
+            }
+          }
+        }
+      ],
+      [
+        "expo-widgets",
+        {
+          "widgets": [
+            {
+              "name": "LittleGarden",
+              "displayName": "LittleDays Garden",
+              "description": "Your garden at a glance",
+              "ios": {
+                "supportedFamilies": [
+                  "systemSmall",
+                  "systemMedium"
+                ]
+              },
+              "android": {
+                "targetCellWidth": 2,
+                "targetCellHeight": 2
+              }
+            },
+            {
+              "name": "LittleCapture",
+              "displayName": "LittleDays Capture",
+              "description": "Your capture at a glance",
+              "ios": {
+                "supportedFamilies": [
+                  "systemSmall",
+                  "systemMedium"
+                ]
+              },
+              "android": {
+                "targetCellWidth": 2,
+                "targetCellHeight": 2
+              }
+            },
+            {
+              "name": "LittleMoment",
+              "displayName": "LittleDays Moment",
+              "description": "Your moment at a glance",
+              "ios": {
+                "supportedFamilies": [
+                  "systemSmall",
+                  "systemMedium"
+                ]
+              },
+              "android": {
+                "targetCellWidth": 2,
+                "targetCellHeight": 2
+              }
+            }
+          ],
+          "enableAndroid": true
+        }
+      ],
+      "./withShortPaths",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0F1912",
+          "image": "./assets/brand/splash.png",
+          "imageWidth": 200
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Use an approximate location to match the sky or tag a place you choose.",
+          "isAndroidBackgroundLocationEnabled": false,
+          "isIosBackgroundLocationEnabled": false,
+          "locationAlwaysAndWhenInUsePermission": false,
+          "locationAlwaysPermission": false
+        }
+      ],
+      "./withJournal",
+      "./withDictation"
+    ]
+  }
+}

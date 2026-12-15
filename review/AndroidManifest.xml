@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Used ONLY by the side-by-side test copy (-PlittleDaysReview) so its icon is
+     named differently from the real app. Never part of a store build. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+  <application android:label="LittleDays TEST" tools:replace="android:label" />
+</manifest>
