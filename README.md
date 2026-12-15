@@ -1,4 +1,4 @@
-# LittleDays 2.3.0
+# LittleDays 2.4.0
 
 A private photo calendar, a garden that grows once per saved date and a magazine made from the month. This repository contains the native Expo and React Native app, an Android Media3 module, an optional local service and fictional review data.
 
@@ -6,13 +6,13 @@ A private photo calendar, a garden that grows once per saved date and a magazine
 
 [Google and RevenueCat test instructions](docs/GOOGLE-AND-REVENUECAT.md). This debuggable APK is for private use only.
 
-The 2.3.0 Android review build updates 2.1.0. Home keeps the painted meadow, calendar and floating glass bar. Open Garden for a seven-day streak and dated planters, or tap the compass for Explore. A saved day blooms in a pot. See [release notes](docs/RELEASE.md), [verification](docs/QA.md) and [setup](docs/SETUP.md).
+The 2.4.0 Android review build updates 2.1.0. Home keeps the painted meadow, calendar and floating glass bar. Open Garden for a seven-day streak and dated planters, or tap the compass for Explore. A saved day blooms in a pot. See [release notes](docs/RELEASE.md), [verification](docs/QA.md) and [setup](docs/SETUP.md).
 
 If you already have LittleDays, export your journal first from You → Account and export. Choose Update when opening the APK. If Android reports a signature mismatch, stop and keep the old installation. Uninstalling erases app data. No production signing key is included.
 
-Use LittleDays-2.3.0.apk on Android 7.0 or later. This release variant embeds its JS and sample data and uses the Android development certificate. It is for assignment review. Test with fictional media. The app runs offline without Metro or an account.
+Use LittleDays-2.4.0.apk on Android 7.0 or later. This release variant embeds its JS and sample data and uses the Android development certificate. It is for assignment review. Test with fictional media. The app runs offline without Metro or an account.
 
-1. Transfer the APK to a test phone and open it in Files, or run `adb install -r LittleDays-2.3.0.apk` from the review directory with an authorized test device. Launch LittleDays. Package ID is `app.littledays.journal`. Export first if replacing another installation. Removing the app can erase a local journal.
+1. Transfer the APK to a test phone and open it in Files, or run `adb install -r LittleDays-2.4.0.apk` from the review directory with an authorized test device. Launch LittleDays. Package ID is `app.littledays.journal`. Export first if replacing another installation. Removing the app can erase a local journal.
 2. Choose **Look around a sample month**. The sample stays on 14 December 2026 and has nine saved December dates. Save a line today. Expect ten flowers. Add a second moment today and expect ten again. Tap 3 December, save a missed moment and look for eleven.
 3. Open **Garden → A letter from your past** and answer November's question. Leave the extra diary option off to keep the count unchanged. Tap the month heading for older gardens.
 4. Open **Books → Read December 2026**. Turn a page, customise the issue, then choose **Preview & export PDF → Save sample PDF**. This is a free sample. The proof and full reader also work without payment. See [test-store setup](docs/SETUP.md) to test purchases outside the sample.
